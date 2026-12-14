@@ -1,4 +1,4 @@
-# Pocket Web Server + `yo-website` Android App (Non-Root, Knox `0x0`)
+# Phone Website Hosting + `yo-website` Android App (Non-Root, Knox `0x0`)
 
 Turn a locked, non-rooted Samsung Galaxy A15 5G (`SM-A156U` / `SM-A156E`) into a portable ~2W personal web server with a native Android control app (`yo-website`).
 

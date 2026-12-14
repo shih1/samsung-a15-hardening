@@ -1,5 +1,5 @@
-pocket-server/yo-website-android/build/
-pocket-server/yo-website-android/dist/
+phone-website-hosting/yo-website-android/build/
+phone-website-hosting/yo-website-android/dist/
 *.apk
 *.jks
 .DS_Store
